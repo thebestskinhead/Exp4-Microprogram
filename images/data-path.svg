@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+  <rect width="900" height="340" rx="14" fill="#f5f7fb"/>
+  <g font-family="Arial, sans-serif" font-size="17" text-anchor="middle" fill="#18324f">
+    <g fill="#e1edff" stroke="#4874ad" stroke-width="2">
+      <rect x="25" y="115" width="160" height="90" rx="9"/>
+      <rect x="240" y="115" width="150" height="90" rx="9"/>
+      <rect x="455" y="35" width="135" height="60" rx="9"/>
+      <rect x="455" y="225" width="135" height="60" rx="9"/>
+      <rect x="665" y="115" width="110" height="90" rx="9"/>
+      <rect x="795" y="115" width="85" height="90" rx="9"/>
+    </g>
+    <text x="105" y="151">Assembly</text><text x="105" y="177">LOAD / MOV</text>
+    <text x="315" y="151">Assembler</text><text x="315" y="177">.dp</text>
+    <text x="522" y="60">Word</text><text x="522" y="82">Generator</text>
+    <text x="522" y="250">GR1 / GR2</text><text x="522" y="272">Registers</text>
+    <text x="720" y="151">DR1</text><text x="720" y="177">DR2</text>
+    <text x="837" y="151">ALU</text><text x="837" y="177">181</text>
+  </g>
+  <g stroke="#4874ad" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M185 160 H240"/><path d="M390 140 L455 75"/>
+    <path d="M522 95 V225"/><path d="M590 255 L665 190"/>
+    <path d="M775 160 H795"/><path d="M838 205 V310 H522 V285"/>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#4874ad"/></marker></defs>
+  <text x="700" y="328" font-family="Arial" font-size="13" fill="#18324f">ALU result → bus → register</text>
+</svg>
